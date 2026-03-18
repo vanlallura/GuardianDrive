@@ -21,7 +21,7 @@ Deep Learning: TensorFlow / Keras
 
 Math & Logic: NumPy, Scipy
 
-Hardware: Standard Webcam (optimizable for Infrared/NIR sensors)
+Hardware: Standard Webcam
 
 📐 How It Works
 1. Eye Aspect Ratio (EAR)

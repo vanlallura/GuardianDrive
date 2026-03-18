@@ -34,9 +34,7 @@ When the ratio drops below a calibrated threshold for a sustained period, the dr
 
 3. Head Pose EstimationBy mapping 2D image points to a 3D generic face model, the system solves the PnP problem to calculate rotation angles. If the driver's head turns significantly away from the center (e.g., looking down at a phone), the system flags a "distracted" state.
 
-Prerequisites
-Python 3.10+
-Webcam
+Prerequisites:Python 3.10+, Webcam
 
 Installation
 1. Clone the repository:
@@ -44,8 +42,7 @@ https://github.com/vanlallura/GuardianDrive.git
 2. Install dependencies:
 pip install -r requirements.txt
 
-Running the System
-python driver_monitor.py
+Running the System: python driver_monitor.py
 
 Future Roadmap
 1. C++ Migration: Porting the core logic to C++ for better performance
